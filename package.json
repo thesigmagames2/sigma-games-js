@@ -1,0 +1,15 @@
+{
+  "name": "sigma-games-js",
+  "version": "1.0.0",
+  "description": "Sigma AI oyunları - Python'dan JavaScript'e çevrilen versiyon",
+  "main": "SIGMA-AI.js",
+  "scripts": {
+    "start": "node SIGMA-AI.js",
+    "chess": "node SIGMA-CHESS.js",
+    "xox": "node SIGMA-XOX.js",
+    "arena": "node SIGMA-ARENA.js"
+  },
+  "keywords": ["sigma", "ai", "game", "javascript"],
+  "author": "TheSigmaGames2",
+  "license": "MIT"
+}
